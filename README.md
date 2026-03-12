@@ -1,2 +1,2 @@
 # Class-object
-jvascript.class&amp;object
+javascript.class&amp;object
